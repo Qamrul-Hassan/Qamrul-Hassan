@@ -27,6 +27,7 @@ Currently building **[CostNest](https://costnest.site)** — a free calculator h
   <img src="https://img.shields.io/badge/CSS3-1572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB.svg?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/React-61DAFB.svg?style=for-the-badge&logo=react&logoColor=black" alt="React" />
   <img src="https://img.shields.io/badge/Next.js-000000.svg?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/TailwindCSS-38B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="TailwindCSS" />
@@ -55,6 +56,7 @@ Currently building **[CostNest](https://costnest.site)** — a free calculator h
 | &nbsp; | Project | Description | Stack |
 |---|---|---|---|
 | 🧮 | **[CostNest](https://costnest.site)** | 44+ free calculators for Bangladesh & Global — electricity, tax, EMI, construction & more | Next.js · TypeScript · Tailwind CSS |
+| 🤖 | **[Agensi AI Agent Skills](https://www.agensi.io/r/QAMRULHASSAN)** | Commercial `SKILL.md` packs for Claude, Antigravity, Cursor & Codex (SEO, compliance, YouTube, career & audits) | Python · Agent Skills · Automation |
 | 🛍️ | **[Stack Store](https://stack-store.vercel.app)** | Full-stack e-commerce platform with product management, auth, and Stripe checkout | Next.js 16 · TypeScript · Prisma · NextAuth · Stripe |
 | ⛓️ | **[Ethereum Explorer](https://ethereum-explorer-crypto.vercel.app)** | Crypto explorer tracking wallet balances, transactions, NFTs & live prices | Next.js · TypeScript · shadcn/ui · Axios · Web3 APIs |
 | 🌍 | **[Countries Dashboard](https://countries-dashboard-app.vercel.app)** | Fast country explorer with search, region filtering, sorting & accessible UI | Next.js 16 · React 19 · TypeScript · Radix UI · Tailwind v4 |
@@ -67,6 +69,7 @@ Currently building **[CostNest](https://costnest.site)** — a free calculator h
 ### 🔭 Current focus
 
 - 🧮 Growing **[CostNest](https://costnest.site)** — adding tools and improving SEO rankings
+- 🤖 Building & shipping global AI Agent Skills on **[Agensi](https://www.agensi.io/r/QAMRULHASSAN)** with **Python**
 - 📘 Mastering **TypeScript** & **Next.js 16** for type-safe, scalable web applications
 - ⚛️ Crafting modern UI systems with **React 19**, **Tailwind CSS v4**, **shadcn/ui**, and **Framer Motion**
 - 🌐 Building full-stack features with **Node.js**, **Prisma**, **NextAuth**, and **REST APIs**
@@ -82,7 +85,11 @@ Currently building **[CostNest](https://costnest.site)** — a free calculator h
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Qamrul-Hassan&theme=react-dark&hide_border=true&area=true" alt="Activity Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Qamrul-Hassan&theme=dark" alt="Profile Details & Activity" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Qamrul-Hassan&theme=dark&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
@@ -90,7 +97,7 @@ Currently building **[CostNest](https://costnest.site)** — a free calculator h
 ### 🏆 GitHub trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Qamrul-Hassan&theme=onedark&row=1&column=7&no-frame=true&margin-w=8" alt="GitHub Trophies" />
+  <img src="https://github-trophies.vercel.app/?username=Qamrul-Hassan&theme=onedark&row=1&column=7&no-frame=true&margin-w=8" alt="GitHub Trophies" />
 </p>
 
 ---
@@ -128,6 +135,9 @@ Currently building **[CostNest](https://costnest.site)** — a free calculator h
   </a>
   <a href="https://costnest.site" target="_blank">
     <img src="https://img.shields.io/badge/CostNest-3d85c6.svg?style=for-the-badge&logo=google-chrome&logoColor=white" alt="CostNest" />
+  </a>
+  <a href="https://www.agensi.io/r/QAMRULHASSAN" target="_blank">
+    <img src="https://img.shields.io/badge/Agensi_Skills-6D28D9.svg?style=for-the-badge&logo=sparkles&logoColor=white" alt="Agensi Skills" />
   </a>
 </div>
 
